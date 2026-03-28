@@ -1,0 +1,13 @@
+{
+  "name": "nocturnevibes-discord-bot",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "minecraft-server-util": "^5.3.1",
+    "dotenv": "^16.4.5"
+  }
+}
